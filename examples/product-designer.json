@@ -1,0 +1,34 @@
+{
+  "name": "Maria Lindqvist",
+  "role": "Product designer in Gothenburg",
+  "website": "https://example.com/maria",
+  "status": "Open to work",
+  "location": "Gothenburg, remote or hybrid",
+  "about": [
+    "I'm a product designer who likes small, calm tools. I work on the whole flow: research, wireframes, final screens and handover.",
+    "Before design I spent four years in customer support, so I read user problems fast and write clear interface text."
+  ],
+  "languages": [
+    {"name": "Swedish", "level": "Native"},
+    {"name": "English", "level": "Fluent, C1"},
+    {"name": "German", "level": "Basic, A2"}
+  ],
+  "contact": [
+    {"label": "Website", "value": "example.com/maria", "url": "https://example.com/maria"},
+    {"label": "Email", "value": "maria@example.com", "url": "mailto:maria@example.com"},
+    {"label": "LinkedIn", "value": "Maria Lindqvist", "url": "https://example.com/in/maria"}
+  ],
+  "sections": [
+    {"title": "Projects", "items": [
+      {"years": "2026", "title": "Pantry, iPhone app", "text": "Tracks what is in your kitchen and suggests dinner. Designed and tested with 8 households.", "url": "https://example.com/pantry"},
+      {"years": "2025", "title": "Bus Buddy, concept", "text": "A timetable app for small towns, redesigned from a map-first idea to a list-first one."}
+    ]},
+    {"title": "Work Experience", "items": [
+      {"years": "2024 — Now", "title": "Product Designer at Northlight Studio", "text": "Design screens for client apps, run short usability tests and keep the shared component library tidy."},
+      {"years": "2020 — 2024", "title": "Customer Support Specialist at Fika Mail", "text": "Answered up to 40 tickets a day and wrote the help center."}
+    ]},
+    {"title": "Education", "items": [
+      {"years": "2022 — 2024", "title": "UX design course", "text": "Evening programme, Gothenburg Folk University"}
+    ]}
+  ]
+}

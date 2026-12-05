@@ -1,0 +1,33 @@
+{
+  "name": "Tomás Rivera",
+  "role": "Frontend developer in Valencia",
+  "website": "https://example.com/tomas",
+  "status": "Available from January",
+  "location": "Valencia, remote",
+  "about": [
+    "I build fast, accessible interfaces with TypeScript and plain CSS. I like boring technology that still works in five years.",
+    "I care about the details users feel: loading states, keyboard support and layout that does not jump."
+  ],
+  "languages": [
+    {"name": "Spanish", "level": "Native"},
+    {"name": "English", "level": "Fluent, C1"}
+  ],
+  "contact": [
+    {"label": "Website", "value": "example.com/tomas", "url": "https://example.com/tomas"},
+    {"label": "Email", "value": "tomas@example.com", "url": "mailto:tomas@example.com"},
+    {"label": "GitHub", "value": "tomas-r", "url": "https://example.com/github/tomas-r"}
+  ],
+  "sections": [
+    {"title": "Projects", "items": [
+      {"years": "2026", "title": "Paperclip, note-taking web app", "text": "Offline-first notes in the browser. Works without a server and syncs when online.", "url": "https://example.com/paperclip"},
+      {"years": "2025", "title": "Tiny charts, open-source library", "text": "A 3 KB library for simple bar and line charts, used by a few small projects."}
+    ]},
+    {"title": "Work Experience", "items": [
+      {"years": "2023 — Now", "title": "Frontend Developer at Costa Digital", "text": "Build dashboards and marketing sites for local companies, together with two designers."},
+      {"years": "2021 — 2023", "title": "Junior Developer at Mar Web", "text": "Fixed bugs, wrote tests and moved an old site to a component-based setup."}
+    ]},
+    {"title": "Education", "items": [
+      {"years": "2017 — 2021", "title": "BSc Computer Science", "text": "Universitat de València"}
+    ]}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Aiko Tanaka",
+  "role": "Documentary photographer in Osaka",
+  "website": "https://example.com/aiko",
+  "status": "Taking commissions",
+  "location": "Osaka and travel",
+  "about": [
+    "I photograph people at work: markets, workshops and small family businesses. I spend a few days with each place before I shoot.",
+    "My pictures have appeared in local magazines and two small exhibitions."
+  ],
+  "languages": [
+    {"name": "Japanese", "level": "Native"},
+    {"name": "English", "level": "Upper-intermediate, B2"}
+  ],
+  "contact": [
+    {"label": "Website", "value": "example.com/aiko", "url": "https://example.com/aiko"},
+    {"label": "Email", "value": "aiko@example.com", "url": "mailto:aiko@example.com"},
+    {"label": "Instagram", "value": "@aiko.sample", "url": "https://example.com/aiko.sample"}
+  ],
+  "sections": [
+    {"title": "Projects", "items": [
+      {"years": "2026", "title": "Morning Market", "text": "A year at one fish market in Osaka. 40 photographs, shown in a small gallery in autumn."},
+      {"years": "2024", "title": "Hands", "text": "Portraits of craftspeople's hands. Published in a regional magazine."}
+    ]},
+    {"title": "Work Experience", "items": [
+      {"years": "2022 — Now", "title": "Freelance photographer", "text": "Editorial and small-business work: food, interiors and portraits."},
+      {"years": "2019 — 2022", "title": "Assistant at Studio Kita", "text": "Lighting, retouching and client contact on commercial shoots."}
+    ]},
+    {"title": "Education", "items": [
+      {"years": "2015 — 2019", "title": "BA Visual Communication", "text": "Osaka University of Arts"}
+    ]}
+  ]
+}
